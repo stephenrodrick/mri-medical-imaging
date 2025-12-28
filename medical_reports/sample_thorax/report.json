@@ -1,0 +1,25 @@
+{
+  "patient_info": {
+    "Name": "Michael Johnson",
+    "ID": "XR-THORAX-2025-003"
+  },
+  "clinical_findings": "Chest radiograph shows clear lung fields bilaterally. Heart size is normal. Mediastinal contours are unremarkable. No pleural effusion. Costophrenic angles are sharp. Bony thorax is intact. Impression: NORMAL CHEST RADIOGRAPH.",
+  "segmentation": {
+    "method": "Attention U-Net",
+    "coverage_percent": 98.1500015258789,
+    "confidence_score": 0.9963,
+    "area_pixels": 64321
+  },
+  "reconstruction": {
+    "method": "3D CNN Prediction",
+    "depth_estimation": "Edge-based",
+    "dimensions": [
+      32,
+      256,
+      256
+    ],
+    "thickness_mm": 10.0
+  },
+  "timestamp": "C:\\Users\\asus\\Downloads\\iit madras",
+  "status": "SUCCESS"
+}

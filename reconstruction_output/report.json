@@ -1,0 +1,9 @@
+{
+  "patient_info": {
+    "Name": "Sample Patient",
+    "ID": "SAMPLE001"
+  },
+  "clinical_findings": "Generated for demonstration",
+  "segmentation": {
+    "method": "Attention U-Net",
+    "coverage_percent": 
